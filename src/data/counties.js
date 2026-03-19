@@ -1,0 +1,142 @@
+export const kenyaCounties = [
+  { name: "Nairobi", lat: -1.2921, lon: 36.8219 },
+  { name: "Mombasa", lat: -4.0435, lon: 39.6682 },
+  { name: "Kisumu", lat: -0.1022, lon: 34.7617 },
+  { name: "Nakuru", lat: -0.3031, lon: 36.0800 },
+  { name: "Eldoret", lat: 0.5143, lon: 35.2698 },
+  { name: "Kakamega", lat: 0.2827, lon: 34.7519 },
+  { name: "Nyeri", lat: -0.4197, lon: 36.9553 },
+  { name: "Machakos", lat: -1.5177, lon: 37.2634 },
+  { name: "Meru", lat: 0.0500, lon: 37.6500 },
+  { name: "Kilifi", lat: -3.6305, lon: 39.8499 },
+  { name: "Kiambu", lat: -1.1714, lon: 36.8356 },
+  { name: "Bungoma", lat: 0.5635, lon: 34.5606 },
+  { name: "Kisii", lat: -0.6817, lon: 34.7660 },
+  { name: "Thika", lat: -1.0334, lon: 37.0692 },
+  { name: "Malindi", lat: -3.2138, lon: 40.1169 },
+  { name: "Kitui", lat: -1.3671, lon: 38.0106 },
+  { name: "Embu", lat: -0.5389, lon: 37.4583 },
+  { name: "Lamu", lat: -2.2686, lon: 40.9020 },
+  { name: "Garissa", lat: -0.4536, lon: 39.6401 },
+  { name: "Isiolo", lat: 0.3546, lon: 38.2855 },
+  { name: "Marsabit", lat: 2.3347, lon: 37.9857 },
+  { name: "Mandera", lat: 3.9373, lon: 41.8680 },
+  { name: "Wajir", lat: 1.7471, lon: 40.0573 },
+  { name: "Migori", lat: -1.0634, lon: 34.4731 },
+  { name: "Homa Bay", lat: -0.5273, lon: 34.4571 },
+  { name: "Kajiado", lat: -1.8519, lon: 36.7820 },
+  { name: "Kericho", lat: -0.3689, lon: 35.2863 },
+  { name: "Bomet", lat: -0.7833, lon: 35.3400 },
+  { name: "Narok", lat: -1.0789, lon: 35.8604 },
+  { name: "Nyamira", lat: 0.0333, lon: 34.9333 },
+  { name: "Siaya", lat: 0.0607, lon: 34.2882 },
+  { name: "Trans Nzoia", lat: 1.0500, lon: 35.0000 },
+  { name: "Uasin Gishu", lat: 0.5167, lon: 35.2833 },
+  { name: "Nandi", lat: 0.1833, lon: 35.0333 },
+  { name: "Elgeyo-Marakwet", lat: 0.6500, lon: 35.5000 },
+  { name: "West Pokot", lat: 1.2500, lon: 35.1167 },
+  { name: "Samburu", lat: 0.4667, lon: 37.3333 },
+  { name: "Laikipia", lat: 0.3000, lon: 37.0000 },
+  { name: "Turkana", lat: 3.5000, lon: 35.5000 },
+  { name: "Baringo", lat: 0.4667, lon: 36.0000 },
+  { name: "Kirinyaga", lat: -0.5000, lon: 37.3333 },
+  { name: "Murang'a", lat: -0.7167, lon: 37.1500 },
+  { name: "Kirinyaga", lat: -0.5000, lon: 37.3333 },
+  { name: "Taita-Taveta", lat: -3.4000, lon: 38.5000 },
+  { name: "Vihiga", lat: 0.1500, lon: 34.7000 },
+  { name: "Makueni", lat: -1.8333, lon: 37.6167 },
+  { name: "Nyandarua", lat: -0.2500, lon: 36.4167 },
+];
+
+export const popularCities = [
+  { name: "London", country: "United Kingdom" },
+  { name: "New York", country: "United States" },
+  { name: "Tokyo", country: "Japan" },
+  { name: "Paris", country: "France" },
+  { name: "Sydney", country: "Australia" },
+  { name: "Dubai", country: "UAE" },
+  { name: "Singapore", country: "Singapore" },
+  { name: "Berlin", country: "Germany" },
+  { name: "Cairo", country: "Egypt" },
+  { name: "Johannesburg", country: "South Africa" },
+  { name: "Lagos", country: "Nigeria" },
+  { name: "Cape Town", country: "South Africa" },
+  { name: "Moscow", country: "Russia" },
+  { name: "Beijing", country: "China" },
+  { name: "Mumbai", country: "India" },
+  { name: "Bangkok", country: "Thailand" },
+  { name: "Rome", country: "Italy" },
+  { name: "Madrid", country: "Spain" },
+  { name: "Amsterdam", country: "Netherlands" },
+  { name: "Toronto", country: "Canada" },
+];
+
+export const getWeatherIcon = (code, isDay = true) => {
+  const icons = {
+    1000: isDay ? "☀️" : "🌙",
+    1003: isDay ? "⛅" : "☁️",
+    1006: "☁️",
+    1009: "🌥️",
+    1030: "🌫️",
+    1063: "🌦️",
+    1066: "🌨️",
+    1069: "🌨️",
+    1072: "🌨️",
+    1087: "⛈️",
+    1114: "❄️",
+    1117: "❄️",
+    1135: "🌫️",
+    1147: "🌫️",
+    1150: "🌧️",
+    1153: "🌧️",
+    1168: "🌨️",
+    1171: "🌨️",
+    1180: "🌨️",
+    1183: "🌧️",
+    1186: "🌧️",
+    1189: "🌧️",
+    1192: "🌧️",
+    1195: "🌧️",
+    1198: "🌨️",
+    1201: "🌨️",
+    1204: "🌨️",
+    1207: "🌨️",
+    1210: "❄️",
+    1213: "🌨️",
+    1216: "❄️",
+    1219: "❄️",
+    1222: "❄️",
+    1225: "❄️",
+    1237: "🌨️",
+    1240: "🌧️",
+    1243: "🌧️",
+    1246: "🌧️",
+    1249: "🌨️",
+    1252: "🌨️",
+    1255: "❄️",
+    1258: "❄️",
+    1261: "🌨️",
+    1264: "❄️",
+    1273: "⛈️",
+    1276: "⛈️",
+    1279: "🌨️",
+    1282: "❄️",
+  };
+  return icons[code] || "🌤️";
+};
+
+export const getBackgroundGradient = (code, isDay) => {
+  if (!isDay) {
+    return "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)";
+  }
+  
+  if (code === 1000) return "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+  if (code >= 1000 && code <= 1003) return "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)";
+  if (code >= 1006 && code <= 1009) return "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)";
+  if (code >= 1030 && code <= 1147) return "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)";
+  if (code >= 1150 && code <= 1201) return "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+  if (code >= 1204 && code <= 1282) return "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)";
+  if (code >= 1273 && code <= 1282) return "linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%)";
+  
+  return "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+};
